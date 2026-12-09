@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "MultimodeVOCreep: multimode variable-order fractional creep model identified by the Cross-Entropy method"
+type: software
+authors:
+  - family-names: "Telles Ribeiro"
+    given-names: "José Geraldo"
+    affiliation: "Rio de Janeiro State University (UERJ)"
+    orcid: "https://orcid.org/0000-0001-9246-1573"
+    email: "jose.ribeiro@uerj.br"
+repository-code: "https://github.com/josetellesribeiro/MultimodeVOCreep"
+keywords:
+  - creep
+  - polymers
+  - variable-order fractional calculus
+  - viscoelasticity
+  - cross-entropy optimisation
+version: "1.0.0"
